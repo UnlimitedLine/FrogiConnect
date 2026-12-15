@@ -44,6 +44,36 @@
 
 **iPhone:** the file is unsigned. Install it with a signing tool such as Sideloadly, AltStore or ESign.
 
+## المميزات · Features
+
+- **أزرار وإيماءات ولوحة مفاتيح:** تنقّل بالأزرار أو بالسحب على لوحة اللمس، واكتب من لوحة مفاتيح جوالك.
+
+  Buttons, gestures and keyboard: navigate with keys or by swiping on the touchpad, and type with your phone's keyboard.
+
+- **عناصر الشاشة الرئيسية** على الآيفون والأندرويد، لأزرار التحكم بالشاشة.
+
+  Home screen widgets on iPhone and Android, with controls for your TV.
+
+- **إعادة الاتصال تلقائيًا** عند انقطاع الاتصال بالشاشة.
+
+  Reconnects automatically when the connection to the TV drops.
+
+### عند ربطه بمشغّل FROGI STREAM على أندرويد تي في · With FROGI STREAM on Android TV
+
+- **أزرار تتغيّر مع ما تشاهده:** تظهر أدوات التشغيل والتقديم عند عرض فيديو.
+
+  Controls that follow what you watch: playback and seek controls appear while a video is on.
+
+- **أكمل المشاهدة على جوالك:** انقل الفيديو من الشاشة إلى الجوال، ثم أعده إليها من حيث وصلت.*
+
+  Continue on your phone: move the video from the TV to your phone, then send it back where you left off.*
+
+- **من جوال إلى جوال:** مرّر الفيديو إلى جوال آخر متصل بالشاشة بسحبة بإصبعين.*
+
+  Phone to phone: pass the video to another phone connected to the TV with a two-finger swipe.*
+
+\* تتطلب باقة ألترا في FROGI STREAM. · Requires the Ultra plan in FROGI STREAM.
+
 ## يعمل مع · Works with
 
 - FROGI Stream (TCL / Android TV, LG webOS)
