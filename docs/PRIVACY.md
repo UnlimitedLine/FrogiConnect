@@ -1,55 +1,45 @@
 # FROGI CONNECT: Privacy Policy
 
-_Last updated: November 27, 2026_
+_Last updated: December 23, 2026_
 
-FROGI CONNECT is a app that controls your TV from your phone. It works only on your local Wi‑Fi network.
+FROGI CONNECT has no account, ads or tracking, and we do not collect information about you.
 
-## What we collect
-**Nothing.** FROGI CONNECT has no account and no analytics, ads or tracking. It does not send any data to us or to any third party.
+- **On your phone:** your paired TVs and your settings. Deleting the app deletes them.
+- **On your network:** the app finds and controls TVs on your own Wi‑Fi. What you type goes only to your TV.
+- **Motion sensors:** used on the phone only, if you turn on motion control.
 
-## What stays on your phone
-- **Paired TVs:** each TV's name, network address, and pairing token or certificate, so the app can reconnect. Tokens are kept in the iOS Keychain or the Android Keystore.
-- **Your settings:** for example the control mode, invert options and the theme.
-
-This data never leaves your phone, except to the TV you control. Deleting the app deletes it.
-
-## Network use
-The app talks only to TVs on your own local network: FROGI HOME, Android TV / Google TV, LG webOS, Samsung Tizen and Roku. It uses this connection to find TVs, pair with them and send your commands. Text you type with the keyboard is sent only to your TV, and is never stored or logged.
-
-## Motion sensors
-If you turn on motion control, the app reads the phone's motion sensors to move around the TV menus. Motion data is processed on the phone only, and is never stored or sent anywhere except as commands to your TV.
+## Voice commands
+- The microphone works after you press the voice key. With Ultra it can also wait for "Frogi" while the app is open; you can turn that off. It never listens in the background.
+- Your phone turns speech into text, on the phone or through Apple or Google. We never receive or keep your voice.
+- If a sentence is not understood, only its text, with nothing about you, goes through our server to Cloudflare to work out what you meant.
+- If you turn on "Help improve voice commands" in FROGI HOME, we keep the text of those sentences for 90 days, then delete it. It is off by default, and the sentences are not linked to you, so we cannot delete one person's earlier.
 
 ## Children
-The app does not collect personal data from anyone, including children.
+We do not knowingly collect data from children.
 
 ## Contact
-Questions? Open an issue at https://github.com/UnlimitedLine/FrogiConnect/issues
+https://github.com/UnlimitedLine/FrogiConnect/issues
 
 ---
 
 # فروقي كونكت: سياسة الخصوصية
 
-_آخر تحديث: ٢٧ نوفمبر ٢٠٢٦_
+_آخر تحديث: 23 ديسمبر 2026_
 
-فروقي كونكت تطبيق تتحكم فيه بالتلفزيون، ويشتغل على شبكة الواي فاي المحلية عندك بس.
+فروقي كونكت ما فيه حساب ولا إعلانات ولا تتبّع، وما نجمع معلومات عنك.
 
-## وش نجمع؟
-**ولا شيء.** التطبيق ما فيه حسابات ولا تحليلات ولا إعلانات ولا تتبع، وما يرسل أي بيانات لنا ولا لأي طرف ثالث.
+- **في جوالك:** الشاشات المقترنة وإعداداتك، وتنحذف إذا حذفت التطبيق.
+- **في شبكتك:** التطبيق يلقى الشاشات اللي على الواي فاي عندك ويتحكم فيها. واللي تكتبه يروح لشاشتك بس.
+- **حساسات الحركة:** تُستخدم داخل الجوال بس، إذا شغّلت التحكم بالحركة.
 
-## وش يتخزن في جوالك؟
-- **الشاشات المقترنة:** اسم كل شاشة وعنوانها في الشبكة ورمز الاقتران، عشان يتصل فيها مرة ثانية. الرموز محفوظة في Keychain أو Android Keystore.
-- **إعداداتك:** مثل طريقة التحكم والثيم.
-
-هذي البيانات ما تطلع من جوالك إلا للشاشة اللي تتحكم فيها، وتنحذف لما تحذف التطبيق.
-
-## الشبكة
-التطبيق يتكلم بس مع الشاشات اللي في شبكتك المحلية، عشان يلقاها ويقترن فيها ويرسل لها أوامرك. اللي تكتبه بالكيبورد يروح للشاشة بس، وما يتخزن ولا يتسجل.
-
-## حساسات الحركة
-إذا شغّلت التحكم بالحركة، يقرأ التطبيق حساسات الجوال عشان تتنقل في قوائم الشاشة. بيانات الحركة تنعالج في الجوال بس، وما تتخزن ولا تنرسل لأي مكان غير أوامر للشاشة.
+## الأوامر الصوتية
+- المايك يشتغل بعد ما تضغط زر الصوت. ومع ألترا يقدر ينتظر كلمة «فروقي» والتطبيق مفتوح، وتقدر تطفيها. وما يسمع أبدًا في الخلفية.
+- جوالك هو اللي يحوّل الكلام إلى نص، داخله أو عن طريق Apple أو Google. وصوتك ما يوصلنا ولا نحفظه.
+- إذا ما انفهمت جملة، يروح نصها فقط، بدون أي شي عنك، عن طريق خادمنا إلى Cloudflare عشان يحدد المقصود.
+- إذا فعّلت «المساعدة في تحسين الأوامر الصوتية» في فروقي هوم، نحفظ نص هالجمل 90 يوم وبعدها تنحذف. الخيار مقفل من الأساس، والجمل ما ترتبط فيك، فما نقدر نحذف جمل شخص لحاله قبل المدة.
 
 ## الأطفال
-التطبيق ما يجمع بيانات شخصية من أي أحد، والأطفال منهم.
+ما نجمع عن قصد بيانات من الأطفال.
 
 ## التواصل
-عندك سؤال؟ افتح بلاغ في https://github.com/UnlimitedLine/FrogiConnect/issues
+https://github.com/UnlimitedLine/FrogiConnect/issues
