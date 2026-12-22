@@ -1,19 +1,19 @@
 <p align="center">
-  <img src="docs/icon.png" width="128" alt="FROGI Remote">
+  <img src="docs/icon.png" width="128" alt="FROGI Connect">
 </p>
 
-<h1 align="center">FROGI Remote</h1>
+<h1 align="center">FROGI Connect</h1>
 
 <p align="center">
   تحكّم في شاشتك من جوالك، على الآيفون والأندرويد.<br>
-  A remote control for your TV, on iPhone and Android.<br><br>
+  Control your TV from your phone, on iPhone and Android.<br><br>
   <b>مجاني بالكامل، وبلا إعلانات.</b><br>
   <b>Completely free, with no ads.</b>
 </p>
 
 <table align="center">
   <tr>
-    <td align="center"><img src="docs/screenshots/1_classic.jpg" width="190"><br>الريموت · Remote</td>
+    <td align="center"><img src="docs/screenshots/1_classic.jpg" width="190"><br>التحكم · Controls</td>
     <td align="center"><img src="docs/screenshots/3_touchpad.jpg" width="190"><br>لوحة اللمس · Touchpad</td>
     <td align="center"><img src="docs/screenshots/4_keyboard.jpg" width="190"><br>الكيبورد · Keyboard</td>
     <td align="center"><img src="docs/screenshots/5_settings.jpg" width="190"><br>الإعدادات · Settings</td>
@@ -22,15 +22,15 @@
 
 ---
 
-> 📺 **لأفضل تجربة، ثبّت مشغّل [FROGI STREAM](https://github.com/UnlimitedLine/FrogiStream) على شاشتك:** يعمل الريموت معه بكامل مزاياه، من التحكم والكتابة والبحث إلى تسجيل الدخول من الجوال.<br>
-> **For the best experience, install the [FROGI STREAM](https://github.com/UnlimitedLine/FrogiStream) player on your TV:** the remote works with it fully, from control, typing and search to signing in from your phone.
+> 📺 **لأفضل تجربة، ثبّت مشغّل [FROGI HOME](https://github.com/UnlimitedLine/FrogiHome) على شاشتك:** يعمل التطبيق معه بكامل مزاياه، من التحكم والكتابة والبحث إلى تسجيل الدخول من الجوال.<br>
+> **For the best experience, install the [FROGI HOME](https://github.com/UnlimitedLine/FrogiHome) player on your TV:** the app works with it fully, from control, typing and search to signing in from your phone.
 
 ## التحميل · Download
 
 | | الجهاز · Device | الملف · File |
 |---|---|---|
-| 🤖 | أندرويد · Android | **[FrogiRemote.apk](https://github.com/UnlimitedLine/FrogiRemote/releases/latest/download/FrogiRemote.apk)** |
-| 🍎 | آيفون · iPhone | **[FrogiRemote.ipa](https://github.com/UnlimitedLine/FrogiRemote/releases/latest/download/FrogiRemote.ipa)** |
+| 🤖 | أندرويد · Android | **[FrogiConnect.apk](https://github.com/UnlimitedLine/FrogiConnect/releases/latest/download/FrogiConnect.apk)** |
+| 🍎 | آيفون · iPhone | **[FrogiConnect.ipa](https://github.com/UnlimitedLine/FrogiConnect/releases/latest/download/FrogiConnect.ipa)** |
 
 الإصدار الحالي: **1.0** · Current version: **1.0**
 
@@ -58,7 +58,7 @@
 
   Reconnects automatically when the connection to the TV drops.
 
-### عند ربطه بمشغّل FROGI STREAM على أندرويد تي في · With FROGI STREAM on Android TV
+### عند ربطه بمشغّل FROGI HOME على أندرويد تي في · With FROGI HOME on Android TV
 
 - **أزرار تتغيّر مع ما تشاهده:** تظهر أدوات التشغيل والتقديم عند عرض فيديو.
 
@@ -72,11 +72,11 @@
 
   Phone to phone: pass the video to another phone connected to the TV with a two-finger swipe.*
 
-\* تتطلب باقة ألترا في FROGI STREAM. · Requires the Ultra plan in FROGI STREAM.
+\* تتطلب باقة ألترا في FROGI HOME. · Requires the Ultra plan in FROGI HOME.
 
 ## يعمل مع · Works with
 
-- FROGI Stream (TCL / Android TV, LG webOS)
+- FROGI Home (TCL / Android TV, LG webOS)
 - Android TV / Google TV
 - LG webOS
 - Samsung Tizen
