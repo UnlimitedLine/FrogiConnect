@@ -87,5 +87,5 @@ The phone and the TV must be on the same Wi‑Fi network.
 
 ## الخصوصية · Privacy
 
-التطبيق بلا حسابات ولا إعلانات ولا تتبع. التفاصيل في [سياسة الخصوصية](docs/PRIVACY.md).
-The app has no account, ads or tracking. See the [privacy policy](docs/PRIVACY.md).
+بدون حساب ولا إعلانات ولا تتبّع. التفاصيل في [سياسة الخصوصية](docs/PRIVACY.md).
+No account, ads or tracking. See the [privacy policy](docs/PRIVACY.md).
