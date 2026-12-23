@@ -64,13 +64,13 @@
 
   Controls that follow what you watch: playback and seek controls appear while a video is on.
 
-- **أكمل المشاهدة على جوالك:** انقل الفيديو من الشاشة إلى الجوال، ثم أعده إليها من حيث وصلت.*
+- **FROGI AIR، أكمل المشاهدة على جوالك:** انقل الفيديو من الشاشة إلى الجوال، ثم أعده إليها من حيث وصلت.*
 
-  Continue on your phone: move the video from the TV to your phone, then send it back where you left off.*
+  FROGI AIR, continue on your phone: move the video from the TV to your phone, then send it back where you left off.*
 
-- **من جوال إلى جوال:** مرّر الفيديو إلى جوال آخر متصل بالشاشة بسحبة بإصبعين.*
+- **FROGI AIR، من جوال إلى جوال:** مرّر الفيديو إلى جوال آخر متصل بالشاشة بسحبة بإصبعين.*
 
-  Phone to phone: pass the video to another phone connected to the TV with a two-finger swipe.*
+  FROGI AIR, phone to phone: pass the video to another phone connected to the TV with a two-finger swipe.*
 
 \* تتطلب باقة ألترا في FROGI HOME. · Requires the Ultra plan in FROGI HOME.
 
