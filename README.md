@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/icon.png" width="128" alt="FROGI Connect">
+  <img src="docs/icon.png" width="128" alt="FROGI CONNECT">
 </p>
 
-<h1 align="center">FROGI Connect</h1>
+<h1 align="center">FROGI CONNECT</h1>
 
 <p align="center">
   تحكّم في شاشتك من جوالك، على الآيفون والأندرويد.<br>
@@ -76,7 +76,7 @@
 
 ## يعمل مع · Works with
 
-- FROGI Home (TCL / Android TV, LG webOS)
+- FROGI HOME (TCL / Android TV, LG webOS)
 - Android TV / Google TV
 - LG webOS
 - Samsung Tizen
