@@ -1,12 +1,13 @@
 # FROGI CONNECT: Privacy Policy
 
-_Last updated: December 23, 2026_
+_Last updated: December 24, 2026_
 
-FROGI CONNECT has no account, ads or tracking, and we do not collect information about you.
+FROGI CONNECT has no account, ads or tracking, and apart from a subscription you buy in it, we do not collect information about you.
 
 - **On your phone:** your paired TVs and your settings. Deleting the app deletes them.
 - **On your network:** the app finds and controls TVs on your own Wi‑Fi. What you type goes only to your TV.
 - **Motion sensors:** used on the phone only, if you turn on motion control.
+- **Ultra subscription:** if you buy it in the app, our servers receive the plan, the purchase number and its end date from Google Play or the App Store, and keep them with your FROGI HOME account to turn it on. We never receive your card details.
 
 ## Voice commands (FROGI Voice)
 - The microphone works after you press the voice key. With Ultra it can also wait for "Frogi" while the app is open; you can turn that off. It never listens in the background.
@@ -23,13 +24,14 @@ Powered by Unlimited Line®
 
 # FROGI CONNECT: سياسة الخصوصية
 
-_آخر تحديث: 23 ديسمبر 2026_
+_آخر تحديث: 24 ديسمبر 2026_
 
-FROGI CONNECT ما فيه حساب ولا إعلانات ولا تتبّع، وما نجمع معلومات عنك.
+FROGI CONNECT ما فيه حساب ولا إعلانات ولا تتبّع، وما نجمع معلومات عنك إلا الاشتراك إذا اشتريته منه.
 
 - **في جوالك:** الشاشات المقترنة وإعداداتك، وتنحذف إذا حذفت التطبيق.
 - **في شبكتك:** التطبيق يلقى الشاشات اللي على الواي فاي عندك ويتحكم فيها. واللي تكتبه يروح لشاشتك بس.
 - **حساسات الحركة:** تُستخدم داخل الجوال بس، إذا شغّلت التحكم بالحركة.
+- **اشتراك ألترا:** إذا اشتريته من التطبيق، يوصل سيرفراتنا نوع الاشتراك ورقم العملية وتاريخ انتهائه من Google Play أو App Store، ونحفظها مع حسابك في FROGI HOME عشان يتفعّل. وبيانات بطاقتك ما توصلنا أبدًا.
 
 ## الأوامر الصوتية (FROGI Voice)
 - المايك يشتغل بعد ما تضغط زر الصوت. ومع ألترا يقدر ينتظر كلمة «فروقي» والتطبيق مفتوح، وتقدر تطفيها. وما يسمع أبدًا في الخلفية.
